@@ -1,17 +1,30 @@
-import React from 'react';
-import ReactDOM from 'react-dom/client';
-import './index.css';
-import App from './App';
-import reportWebVitals from './reportWebVitals';
+//import React from "react";
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
+import ReactDOM from "react-dom/client";
+
+//import style.css
+import "./style.css";
+
+import Navbar from "./component/Navbar";
+import Categories from "./component/Categories";
+import Saleimg from "./component/Saleimg";
+import Recommended from "./component/Recommended";
+import Topic from "./component/Topic";
+import Popular from "./component/Popular";
+import Footer from "./component/Footer";
+
+// import index.html
+const root =ReactDOM.createRoot(document.getElementById("root"));
+
+
 root.render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
+  <div>
+    <Navbar></Navbar>
+    <Categories></Categories>
+    <Saleimg></Saleimg>
+    <Recommended></Recommended>
+    <Topic></Topic>
+    <Popular></Popular>
+    <Footer></Footer>
+  </div>
 );
-
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();
